@@ -2,7 +2,6 @@
 
 # Mohammed Rafeeq Faraaz Shaik
 
-**BSc Computer Science · University of Greenwich · Final Year**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=4000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=CG+solver+from+scratch+in+Python;Learned+preconditioners+that+cut+iterations+by+86%25;Neural+networks+from+first+principles+in+NumPy)](https://git.io/typing-svg)
 
